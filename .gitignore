@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+data/
+*.csv
+*.zip
+*.data
+*.pkl
+*.joblib
+.DS_Store
+Thumbs.db

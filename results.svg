@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="490" viewBox="0 0 1100 490" role="img">
+  <title>KNN validation and holdout confusion matrix</title>
+  <rect x="0" y="0" width="1100" height="490" rx="18" fill="#12293E" />
+  <text x="36" y="39" fill="#8AF2D5" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="start">UCI  /  CLEVELAND</text>
+  <text x="35" y="84" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="31" font-weight="700" text-anchor="start">Heart disease classification</text>
+  <text x="580" y="39" fill="#C3D9E8" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="start">Selected k</text>
+  <text x="580" y="84" fill="#8AF2D5" font-family="Arial, Helvetica, sans-serif" font-size="32" font-weight="700" text-anchor="start">15</text>
+  <text x="750" y="39" fill="#C3D9E8" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="start">Test accuracy</text>
+  <text x="750" y="84" fill="#8AF2D5" font-family="Arial, Helvetica, sans-serif" font-size="32" font-weight="700" text-anchor="start">78.7%</text>
+  <text x="925" y="39" fill="#C3D9E8" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="start">Test recall</text>
+  <text x="925" y="84" fill="#8AF2D5" font-family="Arial, Helvetica, sans-serif" font-size="32" font-weight="700" text-anchor="start">82.1%</text>
+  <rect x="24" y="116" width="602" height="318" rx="12" fill="#F6FAFC" />
+  <text x="48" y="153" fill="#122E45" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="start">Neighbour selection</text>
+  <text x="48" y="180" fill="#506678" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="start">Mean balanced accuracy across five validation folds</text>
+  <rect x="102" y="220" width="490" height="1" rx="0" fill="#D5E0E7" />
+  <text x="87" y="225" fill="#506678" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="end">84%</text>
+  <rect x="102" y="256" width="490" height="1" rx="0" fill="#D5E0E7" />
+  <text x="87" y="261" fill="#506678" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="end">82%</text>
+  <rect x="102" y="292" width="490" height="1" rx="0" fill="#D5E0E7" />
+  <text x="87" y="297" fill="#506678" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="end">80%</text>
+  <rect x="102" y="328" width="490" height="1" rx="0" fill="#D5E0E7" />
+  <text x="87" y="333" fill="#506678" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="end">78%</text>
+  <rect x="102" y="364" width="490" height="1" rx="0" fill="#D5E0E7" />
+  <text x="87" y="369" fill="#506678" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="end">76%</text>
+  <polyline points="108.00,341.99 167.38,289.65 226.75,283.89 286.12,253.05 345.50,255.21 404.88,286.68 464.25,241.88 523.62,249.25 583.00,279.46" fill="none" stroke="#007F70" stroke-width="3" />
+  <circle cx="108.0" cy="341.98783824870793" r="5" fill="#FFFFFF" stroke="#007F70" stroke-width="3" />
+  <text x="108.0" y="398" fill="#506678" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="middle">1</text>
+  <circle cx="167.375" cy="289.65075504205936" r="5" fill="#FFFFFF" stroke="#007F70" stroke-width="3" />
+  <text x="167.375" y="398" fill="#506678" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="middle">3</text>
+  <circle cx="226.75" cy="283.8870984088376" r="5" fill="#FFFFFF" stroke="#007F70" stroke-width="3" />
+  <text x="226.75" y="398" fill="#506678" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="middle">5</text>
+  <circle cx="286.125" cy="253.04793756967658" r="5" fill="#FFFFFF" stroke="#007F70" stroke-width="3" />
+  <text x="286.125" y="398" fill="#506678" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="middle">7</text>
+  <circle cx="345.5" cy="255.20968886186262" r="5" fill="#FFFFFF" stroke="#007F70" stroke-width="3" />
+  <text x="345.5" y="398" fill="#506678" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="middle">9</text>
+  <circle cx="404.875" cy="286.67822033039414" r="5" fill="#FFFFFF" stroke="#007F70" stroke-width="3" />
+  <text x="404.875" y="398" fill="#506678" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="middle">11</text>
+  <text x="464.25" y="225.87635552852944" fill="#007F70" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="middle">82.8%</text>
+  <circle cx="464.25" cy="241.87635552852944" r="8" fill="#007F70" stroke="#007F70" stroke-width="3" />
+  <text x="464.25" y="398" fill="#007F70" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="middle">15</text>
+  <circle cx="523.625" cy="249.25448464578892" r="5" fill="#FFFFFF" stroke="#007F70" stroke-width="3" />
+  <text x="523.625" y="398" fill="#506678" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="middle">21</text>
+  <circle cx="583.0" cy="279.4642748555792" r="5" fill="#FFFFFF" stroke="#007F70" stroke-width="3" />
+  <text x="583.0" y="398" fill="#506678" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="middle">31</text>
+  <text x="62" y="398" fill="#122E45" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="start">k</text>
+  <rect x="642" y="116" width="434" height="318" rx="12" fill="#F6FAFC" />
+  <text x="666" y="153" fill="#122E45" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="start">Held-out predictions</text>
+  <text x="666" y="180" fill="#506678" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="start">61 test records  /  48 correct</text>
+  <text x="831" y="216" fill="#506678" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="middle">Predicted 0</text>
+  <text x="980" y="216" fill="#506678" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="middle">Predicted 1</text>
+  <text x="666" y="275" fill="#506678" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="start">Actual 0</text>
+  <text x="666" y="367" fill="#506678" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="start">Actual 1</text>
+  <rect x="760" y="229" width="141" height="84" rx="7" fill="#007F70" />
+  <text x="831" y="281" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="700" text-anchor="middle">25</text>
+  <rect x="909" y="229" width="141" height="84" rx="7" fill="#FDE7D9" />
+  <text x="980" y="281" fill="#883B1F" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="700" text-anchor="middle">8</text>
+  <rect x="760" y="321" width="141" height="84" rx="7" fill="#FDE7D9" />
+  <text x="831" y="373" fill="#883B1F" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="700" text-anchor="middle">5</text>
+  <rect x="909" y="321" width="141" height="84" rx="7" fill="#007F70" />
+  <text x="980" y="373" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="700" text-anchor="middle">23</text>
+  <text x="36" y="468" fill="#CBDFED" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="start">0 = absent     /     1 = present     •     Educational benchmark only</text>
+  <text x="1064" y="468" fill="#8AF2D5" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="end">Random seed 42</text>
+</svg>
